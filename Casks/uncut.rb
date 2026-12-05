@@ -1,6 +1,6 @@
 cask "uncut" do
-  version "0.0.8"
-  sha256 "1a7c09cd935a163d2a98903e36f3d0bf95f3fc49f0223c7e670835306c7c9ba9"
+  version "0.0.9"
+  sha256 "629ee54c8a325ccb8a93c5f8e504ec5300d5183bb30e1f4b5bbba2517cc86475"
 
   url "https://github.com/blazejkustra/uncut/releases/download/v#{version}/Uncut-#{version}-arm64-mac.zip"
   name "Uncut"
